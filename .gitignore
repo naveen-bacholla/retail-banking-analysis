@@ -1,0 +1,25 @@
+# Raw data and exports (contain personal data: names, SSNs, card numbers)
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.json
+*.db
+*.sqlite
+
+# Tableau extracts and packaged workbooks with embedded data
+*.hyper
+*.tde
+*.twbx
+
+# Credentials
+*.key
+.env
+service-account*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
